@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_DE30EUR_Germany-30_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_DE30EUR_Germany-30_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 2490,
+  "row_count": 3766,
   "first_candle": {
     "time": 1796084100,
     "Time": "2026-12-01T00:15:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 4
   },
   "last_candle": {
-    "time": 1796245140,
-    "Time": "2026-12-02T20:59:00.000000000Z",
-    "open": 25846.0,
-    "high": 25846.0,
-    "low": 25844.0,
-    "close": 25844.4,
-    "volume": 14
+    "time": 1796345160,
+    "Time": "2026-12-04T00:46:00.000000000Z",
+    "open": 25866.0,
+    "high": 25866.4,
+    "low": 25863.0,
+    "close": 25864.0,
+    "volume": 146
   },
   "csv_file": "OANDA_DE30EUR_Germany-30_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 2490,
+  "csv_row_count": 3766,
   "csv_first_candle": {
     "time": 1796084100,
     "Time": "2026-12-01T00:15:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 4
   },
   "csv_last_candle": {
-    "time": 1796245140,
-    "Time": "2026-12-02T20:59:00.000000000Z",
-    "open": 25846.0,
-    "high": 25846.0,
-    "low": 25844.0,
-    "close": 25844.4,
-    "volume": 14
+    "time": 1796345160,
+    "Time": "2026-12-04T00:46:00.000000000Z",
+    "open": 25866.0,
+    "high": 25866.4,
+    "low": 25863.0,
+    "close": 25864.0,
+    "volume": 146
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-02T21:13:30.000000000Z",
-  "generated_at": "2026-12-02T21:13:30.000000000Z",
+  "verified_at": "2026-12-04T00:47:01.000000000Z",
+  "generated_at": "2026-12-04T00:47:01.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-01T15:28:00Z",
-        "to": "2026-12-02T21:00:00Z",
+        "from": "2026-12-02T20:54:00Z",
+        "to": "2026-12-04T00:47:00Z",
         "code": 200,
         "msg": "OK"
       }
